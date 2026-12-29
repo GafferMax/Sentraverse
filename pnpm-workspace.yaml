@@ -14,3 +14,6 @@ allowBuilds:
 overrides:
   postcss: ">=8.5.23"
   sharp: ">=0.35.4"
+  # pnpm audit 2026-12-26: eslint saja, tidak ikut ke situs.
+  "cross-spawn@>=7.0.0 <7.1.1": ">=7.1.1 <8"
+  "zod@>=4.0.0 <4.6.6": ">=4.6.6 <5"
